@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="180 124 1240 774" role="img" aria-label="KE">
+  <defs>
+    <clipPath id="ke-frame"><rect x="180" y="128" width="1240" height="765"/></clipPath>
+    <clipPath id="ke-e"><path d="M910 128H1410V185A127 127 0 0 1 1283 312H1022V428H1315V490A112 112 0 0 1 1203 602H1022V725H1300A115 115 0 0 1 1415 840V893H830A30 30 0 0 1 800 863V238A110 110 0 0 1 910 128Z"/></clipPath>
+    <g id="ke-k">
+      <rect x="185" y="128" width="268" height="765" rx="45"/>
+      <polygon points="440,434 760,114 1060,114 657,492 1080,907 787,907 440,560"/>
+    </g>
+  </defs>
+  <g clip-path="url(#ke-frame)">
+    <use href="#ke-k" fill="#3A8AB8"/>
+    <path fill="#E4434A" d="M910 128H1410V185A127 127 0 0 1 1283 312H1022V428H1315V490A112 112 0 0 1 1203 602H1022V725H1300A115 115 0 0 1 1415 840V893H830A30 30 0 0 1 800 863V238A110 110 0 0 1 910 128Z"/>
+    <g clip-path="url(#ke-e)"><use href="#ke-k" fill="#1F3354"/></g>
+  </g>
+</svg>
