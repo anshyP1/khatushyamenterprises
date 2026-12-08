@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Illustration: a fan of colour swatch cards opening beside yarn cones and a ball of yarn">
+  <style>
+    .card{animation-duration:9s;animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.45,0,.25,1)}
+    .k0{animation-name:k0}@keyframes k0{0%,10%{transform:rotate(14deg)}14%,66%{transform:rotate(-40deg)}80%,100%{transform:rotate(14deg)}}
+.k1{animation-name:k1}@keyframes k1{0%,10%{transform:rotate(14deg)}16.2%,64.4%{transform:rotate(-30deg)}78.4%,100%{transform:rotate(14deg)}}
+.k2{animation-name:k2}@keyframes k2{0%,10%{transform:rotate(14deg)}18.4%,62.8%{transform:rotate(-20deg)}76.8%,100%{transform:rotate(14deg)}}
+.k3{animation-name:k3}@keyframes k3{0%,10%{transform:rotate(14deg)}20.6%,61.2%{transform:rotate(-10deg)}75.2%,100%{transform:rotate(14deg)}}
+.k4{animation-name:k4}@keyframes k4{0%,10%{transform:rotate(14deg)}22.8%,59.6%{transform:rotate(0deg)}73.6%,100%{transform:rotate(14deg)}}
+.k5{animation-name:k5}@keyframes k5{0%,10%{transform:rotate(14deg)}25%,58%{transform:rotate(10deg)}72%,100%{transform:rotate(14deg)}}
+.k6{animation-name:k6}@keyframes k6{0%,10%{transform:rotate(14deg)}27.2%,56.4%{transform:rotate(20deg)}70.4%,100%{transform:rotate(14deg)}}
+
+    .wind{animation:unwind 1.4s linear infinite}
+    @keyframes unwind{to{transform:translateY(-7px)}}
+    .ball{animation:spin 14s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .s1{animation:s1 4.5s ease-in-out infinite alternate}
+    @keyframes s1{to{d:path("M628 712c40 10 80 40 120 30s30 50 60 40")}}
+    .s2{animation:s2 5.5s ease-in-out infinite alternate}
+    @keyframes s2{to{d:path("M0 745c90 10 170-40 250-20")}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <pattern id="wound" width="10" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 3.5H10" stroke="#fff" stroke-opacity=".18" stroke-width="2"/>
+    </pattern>
+    <clipPath id="cone1"><path d="M520 300h112l34 290a8 8 0 0 1-8 9H486a8 8 0 0 1-8-9Z"/></clipPath>
+    <clipPath id="cone2"><path d="M684 396h52l46 204a8 8 0 0 1-8 9H646a8 8 0 0 1-8-9Z"/></clipPath>
+    <clipPath id="ballclip"><circle r="78"/></clipPath>
+  </defs>
+  <g transform="translate(400 400) scale(.92) translate(-390 -520)">
+  <ellipse cx="610" cy="606" rx="190" ry="26" fill="#3f3e3d" opacity=".06"/>
+  <!-- swatch fan, pivot at the rivet -->
+  <g transform="translate(280 650)">
+    <g class="card k0" transform="rotate(-40)">
+      <rect x="-42" y="-394" width="96" height="404" rx="6" fill="#3f3e3d" opacity=".07"/>
+      <rect x="-48" y="-400" width="96" height="410" rx="6" fill="#fffdfa"/>
+      <path d="M-48 -394a6 6 0 0 1 6-6h84a6 6 0 0 1 6 6V-120H-48Z" fill="#1f3354"/>
+      <rect x="-32" y="-96" width="52" height="5" rx="2.5" fill="#c9bcb0"/>
+      <rect x="-32" y="-80" width="34" height="5" rx="2.5" fill="#ddd2c7"/>
+    </g>    <g class="card k1" transform="rotate(-30)">
+      <rect x="-42" y="-394" width="96" height="404" rx="6" fill="#3f3e3d" opacity=".07"/>
+      <rect x="-48" y="-400" width="96" height="410" rx="6" fill="#fffdfa"/>
+      <path d="M-48 -394a6 6 0 0 1 6-6h84a6 6 0 0 1 6 6V-120H-48Z" fill="#3a8ab8"/>
+      <rect x="-32" y="-96" width="52" height="5" rx="2.5" fill="#c9bcb0"/>
+      <rect x="-32" y="-80" width="34" height="5" rx="2.5" fill="#ddd2c7"/>
+    </g>    <g class="card k2" transform="rotate(-20)">
+      <rect x="-42" y="-394" width="96" height="404" rx="6" fill="#3f3e3d" opacity=".07"/>
+      <rect x="-48" y="-400" width="96" height="410" rx="6" fill="#fffdfa"/>
+      <path d="M-48 -394a6 6 0 0 1 6-6h84a6 6 0 0 1 6 6V-120H-48Z" fill="#9cc0d2"/>
+      <rect x="-32" y="-96" width="52" height="5" rx="2.5" fill="#c9bcb0"/>
+      <rect x="-32" y="-80" width="34" height="5" rx="2.5" fill="#ddd2c7"/>
+    </g>    <g class="card k3" transform="rotate(-10)">
+      <rect x="-42" y="-394" width="96" height="404" rx="6" fill="#3f3e3d" opacity=".07"/>
+      <rect x="-48" y="-400" width="96" height="410" rx="6" fill="#fffdfa"/>
+      <path d="M-48 -394a6 6 0 0 1 6-6h84a6 6 0 0 1 6 6V-120H-48Z" fill="#ece0cd"/>
+      <rect x="-32" y="-96" width="52" height="5" rx="2.5" fill="#c9bcb0"/>
+      <rect x="-32" y="-80" width="34" height="5" rx="2.5" fill="#ddd2c7"/>
+    </g>    <g class="card k4" transform="rotate(0)">
+      <rect x="-42" y="-394" width="96" height="404" rx="6" fill="#3f3e3d" opacity=".07"/>
+      <rect x="-48" y="-400" width="96" height="410" rx="6" fill="#fffdfa"/>
+      <path d="M-48 -394a6 6 0 0 1 6-6h84a6 6 0 0 1 6 6V-120H-48Z" fill="#c98f6e"/>
+      <rect x="-32" y="-96" width="52" height="5" rx="2.5" fill="#c9bcb0"/>
+      <rect x="-32" y="-80" width="34" height="5" rx="2.5" fill="#ddd2c7"/>
+    </g>    <g class="card k5" transform="rotate(10)">
+      <rect x="-42" y="-394" width="96" height="404" rx="6" fill="#3f3e3d" opacity=".07"/>
+      <rect x="-48" y="-400" width="96" height="410" rx="6" fill="#fffdfa"/>
+      <path d="M-48 -394a6 6 0 0 1 6-6h84a6 6 0 0 1 6 6V-120H-48Z" fill="#e4434a"/>
+      <rect x="-32" y="-96" width="52" height="5" rx="2.5" fill="#c9bcb0"/>
+      <rect x="-32" y="-80" width="34" height="5" rx="2.5" fill="#ddd2c7"/>
+    </g>    <g class="card k6" transform="rotate(20)">
+      <rect x="-42" y="-394" width="96" height="404" rx="6" fill="#3f3e3d" opacity=".07"/>
+      <rect x="-48" y="-400" width="96" height="410" rx="6" fill="#fffdfa"/>
+      <path d="M-48 -394a6 6 0 0 1 6-6h84a6 6 0 0 1 6 6V-120H-48Z" fill="#6d7a58"/>
+      <rect x="-32" y="-96" width="52" height="5" rx="2.5" fill="#c9bcb0"/>
+      <rect x="-32" y="-80" width="34" height="5" rx="2.5" fill="#ddd2c7"/>
+    </g>
+    <circle r="13" fill="#b9aea3"/><circle r="5" fill="#fffdfa"/>
+  </g>
+  <!-- tall cone -->
+  <g>
+    <path d="M553 296h46l-4 -44h-38Z" fill="#d9c3ad"/>
+    <path d="M520 300h112l34 290a8 8 0 0 1-8 9H486a8 8 0 0 1-8-9Z" fill="#1f3354"/>
+    <g clip-path="url(#cone1)"><rect class="wind" x="470" y="296" width="200" height="320" fill="url(#wound)"/></g>
+    <ellipse cx="576" cy="300" rx="56" ry="10" fill="#2c3f73"/>
+    <ellipse cx="576" cy="300" rx="20" ry="4" fill="#d9c3ad"/>
+  </g>
+  <!-- short cone -->
+  <g>
+    <path d="M693 392h34l-3 -34h-28Z" fill="#d9c3ad"/>
+    <path d="M684 396h52l46 204a8 8 0 0 1-8 9H646a8 8 0 0 1-8-9Z" fill="#c98f6e"/>
+    <g clip-path="url(#cone2)"><rect class="wind" x="630" y="392" width="160" height="230" fill="url(#wound)"/></g>
+    <ellipse cx="710" cy="396" rx="26" ry="6" fill="#b47a5a"/>
+    <ellipse cx="710" cy="396" rx="10" ry="2.5" fill="#d9c3ad"/>
+  </g>
+  <!-- yarn ball -->
+  <g transform="translate(560 668)">
+    <ellipse cx="6" cy="72" rx="86" ry="12" fill="#3f3e3d" opacity=".08"/>
+    <circle r="78" fill="#e4434a"/>
+    <g clip-path="url(#ballclip)"><g class="ball" fill="none" stroke="#b8323a" stroke-width="3" stroke-opacity=".7">
+      <ellipse rx="96" ry="34" transform="rotate(-30)"/><ellipse rx="96" ry="52" transform="rotate(-30)"/><ellipse rx="96" ry="70" transform="rotate(-30)"/>
+      <ellipse rx="30" ry="96" transform="rotate(40)"/><ellipse rx="50" ry="96" transform="rotate(40)"/>
+    </g></g>
+    <circle r="78" fill="none" stroke="#b8323a" stroke-opacity=".4" stroke-width="2"/>
+  </g>
+  <path class="s1" d="M628 712c50 30 70 10 110 40s40 40 70 40" fill="none" stroke="#e4434a" stroke-width="3" stroke-linecap="round"/>
+  <path class="s2" d="M0 735c90-24 170 10 250-30" fill="none" stroke="#3a8ab8" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

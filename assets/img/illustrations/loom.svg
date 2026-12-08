@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Illustration: a rug being woven on a frame loom, with the shuttle passing through the warp">
+  <style>
+    .grow{animation:grow 16s cubic-bezier(.4,0,.6,1) infinite}
+    @keyframes grow{0%{transform:translateY(0)}80%{transform:translateY(-240px)}88%{transform:translateY(-240px)}96%,100%{transform:translateY(0)}}
+    .growclip{transform-box:fill-box;transform-origin:50% 100%;animation:growclip 16s cubic-bezier(.4,0,.6,1) infinite}
+    @keyframes growclip{0%{transform:scaleY(.505)}80%,88%{transform:scaleY(1)}96%,100%{transform:scaleY(.505)}}
+    .rugfade{animation:rugfade 16s linear infinite}
+    @keyframes rugfade{0%,86%{opacity:1}91%{opacity:0}96%,100%{opacity:1}}
+    .shuttle{animation:across 1.6s cubic-bezier(.45,0,.55,1) infinite alternate}
+    @keyframes across{from{transform:translateX(0)}to{transform:translateX(330px)}}
+    .beater{animation:beat 1.6s ease-in-out infinite}
+    @keyframes beat{0%,70%{transform:translateY(-34px)}85%{transform:translateY(-6px)}100%{transform:translateY(-34px)}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <pattern id="lweft" width="8" height="6" patternUnits="userSpaceOnUse"><path d="M0 3H8" stroke="#fff" stroke-opacity=".2" stroke-width="2"/></pattern>
+    <clipPath id="woven"><rect class="growclip" x="180" y="360" width="440" height="485"/></clipPath>
+  </defs>
+  <ellipse cx="400" cy="948" rx="330" ry="22" fill="#3f3e3d" opacity=".07"/>
+  <!-- frame -->
+  <rect x="140" y="70" width="30" height="880" rx="6" fill="#c9a27a"/>
+  <rect x="630" y="70" width="30" height="880" rx="6" fill="#c9a27a"/>
+  <rect x="110" y="108" width="580" height="34" rx="8" fill="#b8916a"/>
+  <rect x="110" y="838" width="580" height="34" rx="8" fill="#b8916a"/>
+  <rect x="140" y="70" width="8" height="880" fill="#fff" opacity=".18"/>
+  <rect x="630" y="70" width="8" height="880" fill="#fff" opacity=".18"/>
+  <!-- warp -->
+  <path d="M192 140V840M204 140V840M216 140V840M228 140V840M240 140V840M252 140V840M264 140V840M276 140V840M288 140V840M300 140V840M312 140V840M324 140V840M336 140V840M348 140V840M360 140V840M372 140V840M384 140V840M396 140V840M408 140V840M420 140V840M432 140V840M444 140V840M456 140V840M468 140V840M480 140V840M492 140V840M504 140V840M516 140V840M528 140V840M540 140V840M552 140V840M564 140V840M576 140V840M588 140V840M600 140V840M612 140V840" stroke="#d9c7b2" stroke-width="2.5"/>
+  <!-- the woven rug, revealed upward -->
+  <g clip-path="url(#woven)"><g class="rugfade">
+    <rect x="186" y="340" width="428" height="500" fill="#ece0cd"/>
+    <rect x="186" y="810" width="428" height="30" fill="#1f3354"/>
+    <rect x="186" y="790" width="428" height="10" fill="#e4434a"/>
+    <rect x="186" y="770" width="428" height="8" fill="#1f3354"/>
+    <g>
+      <path d="M250 650L310 700L250 750L190 700Z M400 650L460 700L400 750L340 700Z M550 650L610 700L550 750L490 700Z" fill="#e4434a"/>
+      <path d="M250 675L280 700L250 725L220 700Z M400 675L430 700L400 725L370 700Z M550 675L580 700L550 725L520 700Z" fill="#ece0cd"/>
+      <path d="M250 690L262 700L250 710L238 700Z M400 690L412 700L400 710L388 700Z M550 690L562 700L550 710L538 700Z" fill="#3a8ab8"/>
+      <path d="M186 700L190 700 M310 700L340 700 M460 700L490 700 M610 700L614 700" stroke="#1f3354" stroke-width="6"/>
+    </g>
+    <rect x="186" y="616" width="428" height="12" fill="#1f3354"/>
+    <rect x="186" y="592" width="428" height="6" fill="#3a8ab8"/>
+    <rect x="186" y="580" width="428" height="6" fill="#3a8ab8"/>
+    <path d="M186 540L222 512L258 540L294 512L330 540L366 512L402 540L438 512L474 540L510 512L546 540L582 512L618 540" fill="none" stroke="#1f3354" stroke-width="9" stroke-linejoin="round"/>
+    <rect x="186" y="462" width="428" height="22" fill="#e4434a"/>
+    <rect x="186" y="430" width="428" height="8" fill="#c9a27a"/>
+    <rect x="186" y="398" width="428" height="16" fill="#1f3354"/>
+    <path d="M250 340L290 370L250 400L210 370Z M400 340L440 370L400 400L360 370Z M550 340L590 370L550 400L510 370Z" fill="#c9a27a"/>
+    <rect x="186" y="340" width="428" height="500" fill="url(#lweft)"/>
+  </g></g>
+  <!-- beater comb and shuttle ride on the woven edge -->
+  <g class="grow"><g class="beater">
+    <rect x="176" y="590" width="448" height="12" rx="4" fill="#8a6d52"/>
+    <path d="M198 602v14M210 602v14M222 602v14M234 602v14M246 602v14M258 602v14M270 602v14M282 602v14M294 602v14M306 602v14M318 602v14M330 602v14M342 602v14M354 602v14M366 602v14M378 602v14M390 602v14M402 602v14M414 602v14M426 602v14M438 602v14M450 602v14M462 602v14M474 602v14M486 602v14M498 602v14M510 602v14M522 602v14M534 602v14M546 602v14M558 602v14M570 602v14M582 602v14M594 602v14M606 602v14M618 602v14" stroke="#8a6d52" stroke-width="2"/>
+  </g></g>
+  <g class="grow"><g class="shuttle">
+    <g transform="translate(205 586)">
+      <path d="M-34 0Q-17 -11 0 -11H40Q57 -11 74 0Q57 11 40 11H0Q-17 11 -34 0Z" fill="#1f3354"/>
+      <rect x="4" y="-5" width="32" height="10" rx="3" fill="#e4434a"/>
+      <path d="M-30 -2H70" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+    </g>
+  </g></g>
+  <!-- yarn on the floor -->
+  <g transform="translate(700 900)">
+    <circle r="42" fill="#3a8ab8"/>
+    <g fill="none" stroke="#2c6f96" stroke-width="2.5"><ellipse rx="50" ry="20" transform="rotate(-30)"/><ellipse rx="50" ry="32" transform="rotate(-30)"/><ellipse rx="18" ry="50" transform="rotate(35)"/></g>
+  </g>
+  <path d="M664 912C600 930 560 900 520 925" fill="none" stroke="#3a8ab8" stroke-width="3" stroke-linecap="round"/>
+</svg>

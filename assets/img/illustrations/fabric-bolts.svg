@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Illustration: bolts of woven fabric stacked in a pyramid, one unrolling a striped length">
+  <style>
+    .turn{transform-box:fill-box;transform-origin:50% 50%;animation:turn 18s linear infinite}
+    .turn.rev{animation-direction:reverse;animation-duration:24s}
+    @keyframes turn{to{transform:rotate(360deg)}}
+    .cloth{animation:drape 5s ease-in-out infinite alternate}
+    @keyframes drape{to{d:path("M400 402C560 396 700 420 690 540S730 790 700 900")}}
+    .tag{transform-box:fill-box;transform-origin:50% 0;animation:tag 3.2s ease-in-out infinite alternate}
+    @keyframes tag{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <ellipse cx="420" cy="880" rx="340" ry="24" fill="#3f3e3d" opacity=".07"/>
+  <!-- unrolled length: a wide stroke, dashes become the stripes -->
+  <path class="cloth" d="M400 402C560 404 690 420 700 520S690 800 720 900" fill="none" stroke="#ece0cd" stroke-width="78"/>
+  <path class="cloth" d="M400 402C560 404 690 420 700 520S690 800 720 900" fill="none" stroke="#1f3354" stroke-width="58"/>
+  <path class="cloth" d="M400 402C560 404 690 420 700 520S690 800 720 900" fill="none" stroke="#ece0cd" stroke-width="44"/>
+  <path class="cloth" d="M400 402C560 404 690 420 700 520S690 800 720 900" fill="none" stroke="#e4434a" stroke-width="16"/>
+  <path class="cloth" d="M400 402C560 404 690 420 700 520S690 800 720 900" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="78" stroke-dasharray="2 5"/>
+  <g transform="translate(230 780)">
+    <circle r="86" fill="#1f3354"/>
+    <g class="turn " fill="none" stroke="#2c3f73" stroke-width="2.5">
+      <circle r="72"/><circle r="58"/><circle r="44"/><circle r="30"/>
+      <path d="M0 -86V-22" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+    </g>
+    <circle r="20" fill="#d9c3ad"/><circle r="9" fill="#fff"/>
+  </g>  <g transform="translate(400 780)">
+    <circle r="86" fill="#c98f6e"/>
+    <g class="turn rev" fill="none" stroke="#b47a5a" stroke-width="2.5">
+      <circle r="72"/><circle r="58"/><circle r="44"/><circle r="30"/>
+      <path d="M0 -86V-22" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+    </g>
+    <circle r="20" fill="#d9c3ad"/><circle r="9" fill="#fff"/>
+  </g>  <g transform="translate(570 780)">
+    <circle r="86" fill="#3a8ab8"/>
+    <g class="turn " fill="none" stroke="#2c6f96" stroke-width="2.5">
+      <circle r="72"/><circle r="58"/><circle r="44"/><circle r="30"/>
+      <path d="M0 -86V-22" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+    </g>
+    <circle r="20" fill="#d9c3ad"/><circle r="9" fill="#fff"/>
+  </g>  <g transform="translate(315 633)">
+    <circle r="86" fill="#ece0cd"/>
+    <g class="turn rev" fill="none" stroke="#d9c7b2" stroke-width="2.5">
+      <circle r="72"/><circle r="58"/><circle r="44"/><circle r="30"/>
+      <path d="M0 -86V-22" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+    </g>
+    <circle r="20" fill="#d9c3ad"/><circle r="9" fill="#fff"/>
+  </g>  <g transform="translate(485 633)">
+    <circle r="86" fill="#e4434a"/>
+    <g class="turn " fill="none" stroke="#b8323a" stroke-width="2.5">
+      <circle r="72"/><circle r="58"/><circle r="44"/><circle r="30"/>
+      <path d="M0 -86V-22" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+    </g>
+    <circle r="20" fill="#d9c3ad"/><circle r="9" fill="#fff"/>
+  </g>  <g transform="translate(400 486)">
+    <circle r="86" fill="#6d7a58"/>
+    <g class="turn rev" fill="none" stroke="#5a6648" stroke-width="2.5">
+      <circle r="72"/><circle r="58"/><circle r="44"/><circle r="30"/>
+      <path d="M0 -86V-22" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+    </g>
+    <circle r="20" fill="#d9c3ad"/><circle r="9" fill="#fff"/>
+  </g>
+  <!-- shade tag hanging from the top bolt -->
+  <g class="tag">
+    <path d="M400 400V430" stroke="#8a6d52" stroke-width="2"/>
+    <rect x="376" y="430" width="48" height="66" rx="4" fill="#fffdfa" stroke="#e2d6cb"/>
+    <rect x="384" y="440" width="32" height="20" fill="#6d7a58"/>
+    <rect x="384" y="468" width="26" height="4" rx="2" fill="#c9bcb0"/><rect x="384" y="478" width="18" height="4" rx="2" fill="#ddd2c7"/>
+  </g>
+</svg>

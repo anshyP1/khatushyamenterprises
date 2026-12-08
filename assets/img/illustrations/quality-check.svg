@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustration: a magnifying glass inspecting folded woven fabric beside a quality checklist being ticked off">
+  <style>
+    .lens{animation:scan 10s cubic-bezier(.45,0,.55,1) infinite}
+    @keyframes scan{0%,4%{transform:translate(0,0)}22%{transform:translate(150px,-10px)}40%{transform:translate(70px,90px)}58%{transform:translate(200px,100px)}76%,100%{transform:translate(0,0)}}
+    .t0{animation:t0 10s ease-out infinite}@keyframes t0{0%,8%{stroke-dashoffset:1}14%,88%{stroke-dashoffset:0}94%,100%{stroke-dashoffset:1}}
+.t1{animation:t1 10s ease-out infinite}@keyframes t1{0%,22%{stroke-dashoffset:1}28%,88%{stroke-dashoffset:0}94%,100%{stroke-dashoffset:1}}
+.t2{animation:t2 10s ease-out infinite}@keyframes t2{0%,36%{stroke-dashoffset:1}42%,88%{stroke-dashoffset:0}94%,100%{stroke-dashoffset:1}}
+.t3{animation:t3 10s ease-out infinite}@keyframes t3{0%,50%{stroke-dashoffset:1}56%,88%{stroke-dashoffset:0}94%,100%{stroke-dashoffset:1}}
+
+    .stamp{transform-box:fill-box;transform-origin:50% 50%;animation:stamp 10s cubic-bezier(.3,1.6,.5,1) infinite}
+    @keyframes stamp{0%,66%{opacity:0;transform:scale(1.6) rotate(-14deg)}72%,88%{opacity:1;transform:scale(1) rotate(-14deg)}94%,100%{opacity:0;transform:scale(1) rotate(-14deg)}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}[class^="t"]{stroke-dashoffset:0}.stamp{opacity:1}}
+  </style>
+  <defs>
+    <pattern id="qweave" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#e8d8ca"/><rect width="8" height="8" fill="#d9c3ad"/><rect x="8" y="8" width="8" height="8" fill="#d9c3ad"/>
+    </pattern>
+    <pattern id="qstripe" width="40" height="10" patternUnits="userSpaceOnUse"><rect width="40" height="10" fill="#ece0cd"/><rect width="14" height="10" fill="#1f3354"/><rect x="22" width="5" height="10" fill="#e4434a"/></pattern>
+    <clipPath id="glass"><circle cx="230" cy="300" r="64"/></clipPath>
+  </defs>
+  <ellipse cx="400" cy="530" rx="340" ry="20" fill="#3f3e3d" opacity=".07"/>
+  <!-- folded stack -->
+  <g>
+    <rect x="80" y="440" width="350" height="70" rx="14" fill="#3a8ab8"/><rect x="80" y="440" width="350" height="70" rx="14" fill="url(#qweave)" opacity=".18"/>
+    <rect x="96" y="372" width="330" height="72" rx="14" fill="#e4434a"/><rect x="96" y="372" width="330" height="72" rx="14" fill="url(#qweave)" opacity=".15"/>
+    <rect x="86" y="300" width="340" height="76" rx="14" fill="url(#qstripe)"/>
+    <path d="M86 314a14 14 0 0 1 14-14h312" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/>
+  </g>
+  <!-- checklist -->
+  <rect x="488" y="112" width="250" height="380" rx="12" fill="#3f3e3d" opacity=".07"/>
+  <rect x="480" y="100" width="250" height="380" rx="12" fill="#d9c3ad"/>
+  <rect x="494" y="126" width="222" height="340" rx="6" fill="#fffdfa"/>
+  <rect x="560" y="88" width="90" height="30" rx="8" fill="#8a6d52"/>
+  <rect x="512" y="148" width="120" height="8" rx="4" fill="#1f3354" opacity=".75"/>
+    <rect x="512" y="186" width="28" height="28" rx="5" fill="none" stroke="#c9bcb0" stroke-width="2.5"/>
+    <path class="t0" d="M518 200 l7 8 l16 -18" fill="none" stroke="#1f3354" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+    <rect x="556" y="192" width="110" height="6" rx="3" fill="#c9bcb0"/>
+    <rect x="556" y="204" width="70" height="5" rx="2.5" fill="#e2d6cb"/>    <rect x="512" y="252" width="28" height="28" rx="5" fill="none" stroke="#c9bcb0" stroke-width="2.5"/>
+    <path class="t1" d="M518 266 l7 8 l16 -18" fill="none" stroke="#1f3354" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+    <rect x="556" y="258" width="96" height="6" rx="3" fill="#c9bcb0"/>
+    <rect x="556" y="270" width="80" height="5" rx="2.5" fill="#e2d6cb"/>    <rect x="512" y="318" width="28" height="28" rx="5" fill="none" stroke="#c9bcb0" stroke-width="2.5"/>
+    <path class="t2" d="M518 332 l7 8 l16 -18" fill="none" stroke="#1f3354" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+    <rect x="556" y="324" width="110" height="6" rx="3" fill="#c9bcb0"/>
+    <rect x="556" y="336" width="90" height="5" rx="2.5" fill="#e2d6cb"/>    <rect x="512" y="384" width="28" height="28" rx="5" fill="none" stroke="#c9bcb0" stroke-width="2.5"/>
+    <path class="t3" d="M518 398 l7 8 l16 -18" fill="none" stroke="#1f3354" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+    <rect x="556" y="390" width="96" height="6" rx="3" fill="#c9bcb0"/>
+    <rect x="556" y="402" width="70" height="5" rx="2.5" fill="#e2d6cb"/>
+  <g class="stamp">
+    <circle cx="660" cy="420" r="36" fill="none" stroke="#e4434a" stroke-width="4"/>
+    <circle cx="660" cy="420" r="28" fill="none" stroke="#e4434a" stroke-width="1.5"/>
+    <path d="M646 420l10 10l18-20" fill="none" stroke="#e4434a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- magnifier: the lens shows the weave enlarged -->
+  <g class="lens">
+    <g clip-path="url(#glass)">
+      <rect x="150" y="220" width="160" height="160" fill="#ece0cd"/>
+      <g fill="#1f3354"><rect x="150" y="220" width="160" height="34"/><rect x="150" y="300" width="160" height="34"/></g>
+      <rect x="150" y="270" width="160" height="12" fill="#e4434a"/>
+      <path d="M150 230H310M150 244H310M150 286H310M150 314H310M150 328H310M150 350H310M150 366H310" stroke="#fff" stroke-opacity=".25" stroke-width="3"/>
+      <path d="M170 220V380M190 220V380M210 220V380M230 220V380M250 220V380M270 220V380M290 220V380" stroke="#000" stroke-opacity=".08" stroke-width="3"/>
+    </g>
+    <circle cx="230" cy="300" r="64" fill="#fff" opacity=".12"/>
+    <path d="M196 262a50 50 0 0 1 40-14" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="230" cy="300" r="66" fill="none" stroke="#1f3354" stroke-width="12"/>
+    <path d="M278 348l64 64" stroke="#8a6d52" stroke-width="22" stroke-linecap="round"/>
+    <path d="M278 348l18 18" stroke="#1f3354" stroke-width="24" stroke-linecap="round"/>
+  </g>
+</svg>
